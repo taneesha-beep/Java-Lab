@@ -1,0 +1,5 @@
+cloud usage report
+user name: hjrbefk
+service type: cloud storage
+usage units: 55
+total bill: ₹275.0
